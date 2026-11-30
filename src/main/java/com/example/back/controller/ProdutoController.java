@@ -24,7 +24,7 @@ public class ProdutoController {
     }
 
     @GetMapping("/{id}")
-    public Produto buscarPorId(@PathVariable Long id) {
+    public Produto buscarPorId(@PathVariable("id") Long id) {
         return produtoRepository.findById(id).orElse(null);
     }
 
