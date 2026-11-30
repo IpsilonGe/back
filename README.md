@@ -117,3 +117,7 @@ A API ficará disponível em `http://localhost:8080`.
 ## Autor
 
 Desenvolvido por **Yuri Gabriel**.
+
+## Documentação do Trabalho
+
+- [Acessar PDF do trabalho](./docs/Trabalho_Backend.pdf)
